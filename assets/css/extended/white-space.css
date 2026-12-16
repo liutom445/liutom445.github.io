@@ -1,0 +1,33 @@
+/* A little white space — shared reading pages */
+body {
+  --theme:#fff; --primary:#202020; --secondary:#686868; --content:#272727;
+  --entry:var(--theme); --border:#dedede; --post-width:760px;
+  font: 15px/1.8 "Courier New", "PingFang SC", monospace;
+  background:var(--theme); color:var(--primary);
+}
+body.dark, html[data-theme="dark"] body {
+  --theme:#191a1e; --primary:#e6e5e1; --secondary:#aeafb5;
+  --content:#e6e5e1; --border:#404147;
+}
+.header .nav {max-width:none; padding:24px clamp(18px,3vw,42px); gap:14px; line-height:1.6; align-items:center}
+.nav .logo,.nav #menu {margin:0}
+.nav .logo>a {display:flex;align-items:center;gap:12px;font-size:14px;font-weight:400;letter-spacing:2px}
+.nav .logo>a::before {content:""; width:23px; height:30px; background:currentColor; mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2025%2032%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.2%22%20aria-hidden%3D%22true%22%3E%3Cpath%20d%3D%22M4%2029%204.5%203%2021%202.5%2020.8%2029.2%204%2029ZM7%2028.7%207.4%206%2018.6%205.8%2018.5%2028.8M2%2030h22%22%2F%3E%3Ccircle%20cx%3D%2215.8%22%20cy%3D%2218.5%22%20r%3D%22.8%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat}
+.nav #theme-toggle svg {width:17px;height:17px}
+.nav #menu {flex-wrap:wrap;gap:8px 18px;white-space:normal}
+.nav #menu li {margin:0;font-size:12px}
+.nav #menu a:hover,.nav #menu .active {text-decoration:underline;text-underline-offset:6px;border:0}
+body .main {max-width:808px;padding:clamp(28px,6vh,78px) clamp(20px,4vw,32px);overflow-wrap:anywhere}
+.main .post-header,.main .page-header {text-align:center;margin:0 auto 3rem}
+.main .post-title,.main .page-header h1 {font:400 clamp(26px,4vw,40px)/1.25 Consolas,Menlo,monospace;letter-spacing:-.05em;margin:18px auto}
+.main .post-description,.main .breadcrumbs,.main .post-meta {font-size:12px;letter-spacing:1px;color:var(--secondary);justify-content:center}
+.main .post-content {font:inherit;color:var(--content)}
+.main p {text-indent:0}
+.main .post-content :is(h1,h2,h3,h4),.entry-header h2 {font:400 1.25em/1.5 Consolas,Menlo,monospace;letter-spacing:-.035em}
+.main .post-content h1 {font-size:1.6em}
+.main .post-content hr {height:1px;width:38px;background:var(--secondary);margin:36px auto}
+.main :is(.toc,.post-entry,.paginav,#searchInput) {background:transparent;border:1px solid var(--border);border-radius:0;box-shadow:none;font-size:14px}
+.main #searchInput {color:var(--primary);font:inherit;border-color:var(--secondary)}
+.main .toc {font-size:13px;line-height:1.8}
+.footer {font-size:11px;letter-spacing:.04em}
+@media(max-width:800px){.header .nav{display:block}.nav #menu{margin-top:18px;gap:8px 14px}.nav .logo{justify-content:space-between}.main .post-content{font-size:14px}}
